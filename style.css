@@ -1,0 +1,42 @@
+/* style.css */
+
+/* General Styles */
+body {
+    background-color: #0d0d0d; /* Deep Dark Background */
+    color: #e0e0e0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Header & Navigation */
+header {
+    background: linear-gradient(90deg, #1a1a1a, #ff003c); /* Gaming Red Accent */
+    color: white;
+    padding: 2rem;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+nav {
+    background-color: #1a1a1a;
+    padding: 1rem;
+    text-align: center;
+    border-bottom: 2px solid #ff003c;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff003c;
+}
